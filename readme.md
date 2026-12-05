@@ -512,3 +512,9 @@ Màquina utilitzada a l’aula dins dels mòduls:
 ---
 
 🧠 *“It works on my machine” deixa de ser una excusa quan tots feu servir la mateixa.* 😄
+
+## Manteniment del laboratori
+
+Abans d’actualitzar el sistema, crea una instantània de la màquina virtual i guarda els fitxers de treball fora de la VM. Revisa l’espai disponible i comprova les aplicacions després de l’actualització. Mantén l’entorn de pràctiques aïllat i no reutilitzis credencials genèriques fora de l’aula.
+
+Aquest document descriu la màquina original del curs 2025-2026; no certifica una nova versió de la imatge.
