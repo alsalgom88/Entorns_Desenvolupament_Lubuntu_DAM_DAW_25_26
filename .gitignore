@@ -1,0 +1,8 @@
+# Fitxers locals i temporals
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.env
+.env.local
